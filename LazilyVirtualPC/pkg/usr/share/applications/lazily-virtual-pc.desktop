@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Lazily Virtual PC
+Comment=Run Linux in a virtual machine
+Comment[ja]=ISO・USBから仮想PCを起動
+Icon=computer
+Exec=/usr/bin/lazily-virtual-pc
+Terminal=false
+Categories=System;Emulator;
+StartupNotify=false

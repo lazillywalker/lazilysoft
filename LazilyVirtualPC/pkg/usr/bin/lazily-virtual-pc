@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 -I -B -c 'import sys,runpy; sys.path.insert(0,"/usr/lib/lazily-virtual-pc"); runpy.run_path("/usr/lib/lazily-virtual-pc/main.py",run_name="__main__")'
