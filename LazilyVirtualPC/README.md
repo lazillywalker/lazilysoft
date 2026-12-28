@@ -2,6 +2,11 @@
 
 Linux Mint・Ubuntu系のamd64環境向け。Python 3、GTK 3、QEMUを使います。配布前に実機テストが必要です。
 
+## ダウンロード（0.1.7 試作版）
+
+- [DEB版（Linux Mint・Ubuntu向け、amd64）](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyVirtualPC-v0.1.7/lazily-virtual-pc_0.1.7-1_amd64.deb)
+- [ZIP版](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyVirtualPC-v0.1.7/LazilyVirtualPC-0.1.7.zip)
+
 ## 最初の起動
 
 DEBをダブルクリックし、パッケージインストーラーで依存関係と変更内容を確認して導入します。不足パッケージの取得にはネット接続と利用可能なAPTリポジトリが必要です。端末ならダウンロード先で次を実行します。
