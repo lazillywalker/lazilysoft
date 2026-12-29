@@ -1,6 +1,15 @@
-# Lazily Network Log Monitor 0.1.2 試験版
+# Lazily Network Log Monitor 0.1.3 試験版
 
-[無料ダウンロード](https://github.com/lazillywalker/lazilysoft/releases/tag/LazilyNetworkLogMonitor-v0.1.2) · [動作報告・不具合報告](https://github.com/lazillywalker/lazilysoft/issues/new?template=lazily-network-log-monitor.yml) · [English](README.md)
+[無料ダウンロード](https://github.com/lazillywalker/lazilysoft/releases/tag/LazilyNetworkLogMonitor-v0.1.3) · [動作報告・不具合報告](https://github.com/lazillywalker/lazilysoft/issues/new?template=lazily-network-log-monitor.yml) · [English](README.md)
+
+## 0.1.3 トレイ修正
+
+「トレイを終了（監視は継続）」でアイコンだけを閉じます。監視の再起動時などに再表示されます。0.1.2 から更新後は次のコマンドでトレイを更新できます。
+
+```sh
+systemctl --user daemon-reload
+systemctl --user restart lazily-network-log-monitor-tray.service
+```
 
 公開の報告欄にログや個人情報を添付しないでください。
 
@@ -14,7 +23,7 @@
 
 ```sh
 systemctl --user stop lazily-network-log-monitor-cleanup.timer lazily-network-log-monitor-cleanup.service lazily-network-log-monitor.service lazily-network-log-monitor-errors.service
-sudo apt install ./lazily-network-log-monitor_0.1.2-1_amd64.deb
+sudo apt install ./lazily-network-log-monitor_0.1.3-1_amd64.deb
 systemctl --user daemon-reload
 lazily-network-log-monitor
 ```
@@ -45,7 +54,7 @@ lazily-network-log-decrypt report.json.lnl report.json
 Linux Mint / Ubuntu amd64 のデスクトップ向けです。DEBを保存したフォルダで実行してください。
 
 ```sh
-sudo apt install ./lazily-network-log-monitor_0.1.2-1_amd64.deb
+sudo apt install ./lazily-network-log-monitor_0.1.3-1_amd64.deb
 lazily-network-log-monitor
 ```
 

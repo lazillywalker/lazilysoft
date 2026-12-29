@@ -1,6 +1,6 @@
-# Lazily Network Log Monitor 0.1.2 시험판
+# Lazily Network Log Monitor 0.1.3 시험판
 
-Linux Mint 또는 Ubuntu amd64에서 sudo apt install ./lazily-network-log-monitor_0.1.2-1_amd64.deb 명령으로 설치합니다. 일반 사용자로 실행하여 설정을 확인하고 기록 시작 후 검색하세요. 창을 닫아도 기록은 계속됩니다. 기본값은 7일, 500 MB이며 자동 삭제를 끄면 한도에서 일시 중지합니다.
+Linux Mint 또는 Ubuntu amd64에서 sudo apt install ./lazily-network-log-monitor_0.1.3-1_amd64.deb 명령으로 설치합니다. 일반 사용자로 실행하여 설정을 확인하고 기록 시작 후 검색하세요. 창을 닫아도 기록은 계속됩니다. 기본값은 7일, 500 MB이며 자동 삭제를 끄면 한도에서 일시 중지합니다.
 
 본인의 연결 정보는 ~/.local/share/lazily-network-log-monitor 에 저장됩니다. 짧은 연결과 비연결 UDP가 누락될 수 있습니다. 자동 전송은 없습니다. 공유 전에 가명 처리된 보고서를 확인하세요. 내보낸 파일은 별도로 관리됩니다. lazily-network-log-remove 실행 시 KEEP은 데이터를 보존합니다.
 

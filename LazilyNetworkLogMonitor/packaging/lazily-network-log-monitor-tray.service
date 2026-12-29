@@ -1,4 +1,6 @@
 [Unit]
+StartLimitIntervalSec=180
+StartLimitBurst=8
 Description=Lazily monitoring notification icon
 After=graphical-session-pre.target
 PartOf=graphical-session.target

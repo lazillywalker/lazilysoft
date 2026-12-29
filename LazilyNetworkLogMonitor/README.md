@@ -1,4 +1,4 @@
-# Lazily Network Log Monitor 0.1.2
+# Lazily Network Log Monitor 0.1.3
 
 **Free preview for Linux Mint and Ubuntu (amd64) · 無料試験版**
 
@@ -8,9 +8,9 @@ Review which apps connected to which IP addresses, group recurring journal error
 
 ### Downloads / ダウンロード
 
-- **[DEB · Install / インストール](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.2/lazily-network-log-monitor_0.1.2-1_amd64.deb)** — lazily-network-log-monitor_0.1.2-1_amd64.deb
-- **[ZIP · Source, tests and build script / ソース・テスト一式](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.2/LazilyNetworkLogMonitor-0.1.2.zip)**
-- [SHA-256 checksums / 照合用ファイル](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.2/SHA256SUMS-0.1.2.txt)
+- **[DEB · Install / インストール](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.3/lazily-network-log-monitor_0.1.3-1_amd64.deb)** — lazily-network-log-monitor_0.1.3-1_amd64.deb
+- **[ZIP · Source, tests and build script / ソース・テスト一式](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.3/LazilyNetworkLogMonitor-0.1.3.zip)**
+- [SHA-256 checksums / 照合用ファイル](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.3/SHA256SUMS-0.1.3.txt)
 
 ### Before installing / 導入前の注意
 
@@ -28,10 +28,10 @@ Working setups and bug reports are both welcome. Please include your OS, desktop
 
 ### Download counts / ダウンロード数
 
-[GitHub release statistics / GitHubの集計データ](https://api.github.com/repos/lazillywalker/lazilysoft/releases/tags/LazilyNetworkLogMonitor-v0.1.2) · Check each asset’s `download_count`. Counts include repeat downloads. / ファイルごとの取得回数です。同じ人による再取得も含みます。
+[GitHub release statistics / GitHubの集計データ](https://api.github.com/repos/lazillywalker/lazilysoft/releases/tags/LazilyNetworkLogMonitor-v0.1.3) · Check each asset’s `download_count`. Counts include repeat downloads. / ファイルごとの取得回数です。同じ人による再取得も含みます。
 
 ```sh
-curl -fsSL 'https://api.github.com/repos/lazillywalker/lazilysoft/releases/tags/LazilyNetworkLogMonitor-v0.1.2' | python3 -c 'import sys,json
+curl -fsSL 'https://api.github.com/repos/lazillywalker/lazilysoft/releases/tags/LazilyNetworkLogMonitor-v0.1.3' | python3 -c 'import sys,json
 for item in json.load(sys.stdin)["assets"]:
     if item["name"].endswith((".deb",".zip")):
         print(item["name"], item["download_count"])'
@@ -43,7 +43,7 @@ for item in json.load(sys.stdin)["assets"]:
 
 Personal Linux connection history with GTK3, SQLite and offline reports. For amd64 Mint and Ubuntu desktops with systemd user sessions. See README_ja.md for the Japanese guide.
 
-Run bash build.sh (requires dpkg-deb and zip), then sudo apt install ./dist/lazily-network-log-monitor_0.1.2-1_amd64.deb. Launch lazily-network-log-monitor as your normal desktop user. Review settings, press Start, then Search. The window can close without stopping the service. Login startup is optional. The daily cleanup timer remains active after Stop. Default retention is 7 days and 500 MB with oldest-first rotation. Turn off automatic deletion to pause at the limit. Exported files are separate.
+Run bash build.sh (requires dpkg-deb and zip), then sudo apt install ./dist/lazily-network-log-monitor_0.1.3-1_amd64.deb. Launch lazily-network-log-monitor as your normal desktop user. Review settings, press Start, then Search. The window can close without stopping the service. Login startup is optional. The daily cleanup timer remains active after Stop. Default retention is 7 days and 500 MB with oldest-first rotation. Turn off automatic deletion to pause at the limit. Exported files are separate.
 
 Only observed sockets for the current UID are stored in ~/.local/share/lazily-network-log-monitor. Short flows and unconnected UDP may be absent. TCP counters are estimates. No payload inspection, automatic upload or integrated AI. Preview pseudonymized reports before sharing. Run lazily-network-log-cli --help for offline queries. Run lazily-network-log-remove as the desktop user to stop, optionally back up and remove. See SECURITY.md, KNOWN_ISSUES.md and TEST_REPORT.md before using.
 

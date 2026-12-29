@@ -1,6 +1,6 @@
-# Lazily Network Log Monitor 0.1.2 • Testversion
+# Lazily Network Log Monitor 0.1.3 • Testversion
 
-Unter Linux Mint oder Ubuntu (amd64) mit sudo apt install ./lazily-network-log-monitor_0.1.2-1_amd64.deb installieren. Als normaler Benutzer starten, Einstellungen prüfen, Starten und dann Suchen wählen. Das Schließen des Fensters beendet die Aufzeichnung nicht. Standard sind 7 Tage und 500 MB. Bei deaktivierter Löschung pausiert die Aufzeichnung am Limit.
+Unter Linux Mint oder Ubuntu (amd64) mit sudo apt install ./lazily-network-log-monitor_0.1.3-1_amd64.deb installieren. Als normaler Benutzer starten, Einstellungen prüfen, Starten und dann Suchen wählen. Das Schließen des Fensters beendet die Aufzeichnung nicht. Standard sind 7 Tage und 500 MB. Bei deaktivierter Löschung pausiert die Aufzeichnung am Limit.
 
 Nur eigene beobachtete Verbindungen in ~/.local/share/lazily-network-log-monitor. Kurze Verbindungen und unverbundenes UDP können fehlen. Keine automatische Übertragung. Pseudonymisierte Berichte vor Weitergabe prüfen. Exporte bleiben erhalten. Entfernung mit lazily-network-log-remove, KEEP behält die Daten.
 

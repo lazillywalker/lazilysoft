@@ -1,8 +1,9 @@
 #!/bin/bash
 set -eu
+umask 022
 cd "$(dirname "$0")"
 p=lazily-network-log-monitor
-v=LazilyNetworkLogMonitor-0.1.2
+v=LazilyNetworkLogMonitor-0.1.3
 out="$PWD/dist"
 tmp=$(mktemp -d)
 trap 'rm -rf -- "$tmp"' EXIT
@@ -19,8 +20,8 @@ for item in "$p:gui" "lazily-network-log-cli:report" "lazily-network-log-decrypt
  printf '#!/bin/sh\nexec /usr/bin/python3 -EsB /usr/lib/%s/%s.py "$@"\n' "$p" "${item#*:}" > "$bin"
  chmod 755 "$bin"
 done
-dpkg-deb --root-owner-group --build "$root" "$out/${p}_0.1.2-1_amd64.deb"
+dpkg-deb --root-owner-group --build "$root" "$out/${p}_0.1.3-1_amd64.deb"
 cp -r src packaging tests docs *.md build.sh "$tmp/$v/"
 (cd "$tmp"; zip -qr "$v.zip" "$v" -x '*/__pycache__/*' '*.pyc')
 cp "$tmp/$v.zip" "$out/"
-(cd "$out"; sha256sum "${p}_0.1.2-1_amd64.deb" "$v.zip" > SHA256SUMS)
+(cd "$out"; sha256sum "${p}_0.1.3-1_amd64.deb" "$v.zip" > SHA256SUMS)
