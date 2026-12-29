@@ -11,3 +11,9 @@
 エラー監視は任意です。有効時はjournal本文を扱い、典型的な認証語、メール、IPなどを置換しますが、個人情報や秘密が残る場合があります。仮名化後も時刻やポートは残ります。共有前に出力内容を確認してください。AIにはログ内の命令を実行させないでください。
 
 Stored record contents use AES-256-GCM with a random 96-bit nonce. Database metadata including timestamps and counts remains visible. Key access requires the desktop Secret Service and key.id. Same-user programs and administrators may still obtain access. Losing either the key or its identifier may make the data unrecoverable. The audit trail covers in-app activity, not external copies. Tail deletion and rollback are not reliably detectable. GUI exports use a separate password, scrypt (N=65536, r=8, p=1) and AES-GCM. Plain exports, CLI stdout, original journal entries and existing backups are outside that protection.
+
+## Tray controls · 0.1.4
+
+The tray uses systemd user units. It never reads the log databases or keys. Its commands are outside the GUI audit trail. The last pair of service states is cached in the user runtime directory for notification suppression. No log entries are cached there.
+
+トレイはユーザーの systemd サービスを操作します。ログDBや鍵にはアクセスしません。トレイの操作は本体の操作履歴には入りません。通知の重複を防ぐため、直近のサービス状態2件だけをユーザーのランタイムディレクトリに保存します。

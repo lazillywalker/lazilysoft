@@ -12,3 +12,9 @@ Batch active socket updates every 15 seconds, flush on observed close, disappear
 - Check GTK display availability before icon creation. Limit startup retries.
 - Run service checks outside the GTK main loop and handle timeouts.
 - Cinnamon Wayland panel behavior still needs testing on a real desktop.
+
+# 0.1.4 — Tray controls (preview)
+- Start or stop either collector for this session. Starts require consent and enable the cleanup timer.
+- Stop both collectors and quit only after verifying their status, or quit just the tray.
+- Keep collector login preferences unchanged. No log format changes.
+- Suppress repeated status notifications across tray restarts in the same user runtime.

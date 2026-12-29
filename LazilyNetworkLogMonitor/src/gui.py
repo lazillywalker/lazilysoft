@@ -25,7 +25,7 @@ def box(vertical=False):
 
 class Main(G.Window):
     def __init__(self):
-        super().__init__(title='Lazily Network Log Monitor   ·   0.1.3')
+        super().__init__(title='Lazily Network Log Monitor   ·   0.1.4')
         self.set_default_size(1100,620)
         self.set_border_width(16)
         self.db=connect()

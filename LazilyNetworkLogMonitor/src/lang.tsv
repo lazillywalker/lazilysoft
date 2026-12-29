@@ -69,3 +69,19 @@ encrypt	パスワードで暗号化（紛失時は復元できません）	Encry
 password	12文字以上のパスワード	Password · 12+ characters	Passwort · mindestens 12 Zeichen	비밀번호 12자 이상
 repeat	確認のため再入力	Repeat password	Passwort wiederholen	비밀번호 확인
 plain	暗号化せずに出力しますか？	Save unencrypted?	Unverschlüsselt speichern?	암호화하지 않고 저장할까요?
+tray_open	画面を開く	Open window	Fenster öffnen	창 열기
+tray_net	通信監視	Network monitoring	Netzwerküberwachung	통신 모니터링
+tray_errors	エラー監視	Error monitoring	Fehlerüberwachung	오류 모니터링
+tray_start	{}を開始	Start {}	{} starten	{} 시작
+tray_stop	{}を停止	Stop {}	{} stoppen	{} 중지
+tray_all	全監視を停止して終了	Stop all monitoring and quit	Alle Überwachungen stoppen und beenden	모든 모니터링 중지 후 종료
+tray_quit	トレイを終了（監視は継続）	Quit tray (keep monitoring)	Symbol schließen (Überwachung läuft weiter)	트레이 종료 (모니터링 계속)
+tray_error_consent	保存済みの設定で今後のジャーナルからエラーをこのPCに記録します。機密情報が含まれる場合があります。開始しますか？	Record errors from new journal entries locally using saved settings? Messages may contain sensitive information.	Neue Journalfehler mit gespeicherten Einstellungen lokal aufzeichnen? Meldungen können vertrauliche Daten enthalten.	저장된 설정으로 새 저널 오류를 이 PC에 기록할까요? 민감한 정보가 포함될 수 있습니다.
+tray_scope	監視の自動起動設定は変わりません。開始すると保存期間に従って古い記録を整理するタイマーが有効になります。	Login preferences stay unchanged. Starting enables scheduled cleanup under your retention settings.	Autostart bleibt unverändert. Der Start aktiviert die geplante Bereinigung gemäß den Speicherfristen.	자동 시작 설정은 유지됩니다. 시작하면 보관 설정에 따른 정리 타이머가 활성화됩니다.
+tray_busy	処理中…	Working…	Wird ausgeführt…	처리 중…
+tray_failed	操作の完了を確認できません。監視状態を確認してください。	Could not confirm the operation. Check monitoring status.	Vorgang nicht bestätigt. Bitte den Dienststatus prüfen.	작업 완료를 확인할 수 없습니다. 모니터링 상태를 확인하세요.
+tray_active	稼働中	Running	Aktiv	실행 중
+tray_inactive	停止中	Stopped	Gestoppt	중지됨
+tray_problem	起動失敗	Failed	Fehlgeschlagen	실패
+tray_unknown	不明	Unknown	Unbekannt	알 수 없음
+tray_err_short	エラー	Errors	Fehler	오류

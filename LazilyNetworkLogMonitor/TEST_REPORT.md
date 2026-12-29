@@ -54,3 +54,9 @@ WALサイズは累積書き込み量ではありません。一時領域でwrite
 未検証項目はDEB実インストール、実キーリングへの登録と自動解除、実ユーザーDBの移行、再起動、トレイの実表示と通知、長時間運用、実機のSSD書き込み量、Ubuntu実機です。
 
 再現はソースのルートで /usr/bin/python3 tests/bench.py を実行。旧版の比較には引数に0.1.1のsrcディレクトリを指定します。テストのisolated.pyは試験専用鍵を使い、DEBには含まれません。
+
+## 0.1.4 トレイ
+
+Debian 13 で tests/check.py、error_check.py、secure.py、tray_check.py の計26件が成功しました。tests/session.py と tests/key_test.py も実行しました。Xvfb で tests/gui_check.py の画面操作と tests/tray_gui_check.py の GTK 3 / Ayatana メニュー操作を確認しました。
+
+個別の開始・停止、開始のキャンセル、全停止時の一部失敗と再試行、トレイだけの終了、遅延した状態取得、トレイ再起動時の通知抑制を確認しました。トレイのサービス操作と通知送信にはテスト用の代替処理を使っています。Cinnamon Wayland の実パネル、実際の systemd ユーザーサービスの切り替え、通知履歴の表示は未検証です。

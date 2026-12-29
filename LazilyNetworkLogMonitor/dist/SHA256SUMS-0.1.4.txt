@@ -1,0 +1,2 @@
+c6b761ff07e3b0ee5c53d18568e320986afbab9f0ab9b253d0c114c239aad630  lazily-network-log-monitor_0.1.4-1_amd64.deb
+29484de67fe0538ed287bea651b96bfbeddf7237379be3c79243a697c8be89ef  LazilyNetworkLogMonitor-0.1.4.zip

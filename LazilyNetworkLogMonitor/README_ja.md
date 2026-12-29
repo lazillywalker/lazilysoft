@@ -1,12 +1,21 @@
-# Lazily Network Log Monitor 0.1.3 試験版
+# Lazily Network Log Monitor 0.1.4 試験版
 
-[無料ダウンロード](https://github.com/lazillywalker/lazilysoft/releases/tag/LazilyNetworkLogMonitor-v0.1.3) · [動作報告・不具合報告](https://github.com/lazillywalker/lazilysoft/issues/new?template=lazily-network-log-monitor.yml) · [English](README.md)
+[無料ダウンロード](https://github.com/lazillywalker/lazilysoft/releases/tag/LazilyNetworkLogMonitor-v0.1.4) · [動作報告・不具合報告](https://github.com/lazillywalker/lazilysoft/issues/new?template=lazily-network-log-monitor.yml) · [English](README.md)
 
-## 0.1.3 トレイ修正
+## 0.1.4 トレイから監視を操作する
 
-「トレイを終了（監視は継続）」でアイコンだけを閉じます。監視の再起動時などに再表示されます。0.1.2 から更新後は次のコマンドでトレイを更新できます。
+- **通信監視**と**エラー監視**を別々に開始・停止できます。開始には確認が必要です。保存済みの設定が使われ、期限切れの記録を整理する共通タイマーも有効になります。両方を個別に停止しても、再開できるようにアイコンは残ります。
+- **全監視を停止して終了**は両方の停止を確認してからトレイを閉じます。失敗したら状態を確認し、再試行してください。
+- **トレイを終了（監視は継続）**はアイコンだけを閉じます。監視サービスの起動時に再表示されます。
+- トレイ操作では監視の自動起動設定を変更しません。次回ログイン時も停止したい場合は、メイン画面の設定で通信の自動起動をオフにし、「エラー履歴」で「記録停止」を押してください。共通タイマーは残ります。
+- 通常はトレイを再起動しても、前回と同じ状態なら再通知しません。既に届いた通知は通知履歴に残ります。
+
+## 0.1.2・0.1.3 からの更新
+
+旧画面を閉じて、DEB を保存したフォルダで実行してください。監視データの形式に変更はありません。
 
 ```sh
+sudo apt install ./lazily-network-log-monitor_0.1.4-1_amd64.deb
 systemctl --user daemon-reload
 systemctl --user restart lazily-network-log-monitor-tray.service
 ```
@@ -23,7 +32,7 @@ systemctl --user restart lazily-network-log-monitor-tray.service
 
 ```sh
 systemctl --user stop lazily-network-log-monitor-cleanup.timer lazily-network-log-monitor-cleanup.service lazily-network-log-monitor.service lazily-network-log-monitor-errors.service
-sudo apt install ./lazily-network-log-monitor_0.1.3-1_amd64.deb
+sudo apt install ./lazily-network-log-monitor_0.1.4-1_amd64.deb
 systemctl --user daemon-reload
 lazily-network-log-monitor
 ```
@@ -41,7 +50,7 @@ systemctl --user start lazily-network-log-monitor-cleanup.timer lazily-network-l
 - キーリングに鍵を保存します。キーリングの鍵とデータフォルダのkey.idを失わないでください。自動ログインでキーリングが施錠されたままの場合は解除後に監視を再開します。鍵の取得に失敗した場合は記録を開始しません。
 - 「操作履歴」でアプリ経由の閲覧、プレビュー、ファイル保存、設定変更、削除等を確認できます。OS上で行われた外部コピーは対象外です。
 - GUIの保存は暗号化が初期値です。12文字以上の別パスワードを2回入力します。復元先には存在しないファイル名を指定してください。次の例で作成されるJSONは平文です。
-- トレイは通信・エラーサービスの起動時に表示されます。メニューで両サービスの状態を確認できます。ログイン時の自動起動を有効にした場合も通知します。デスクトップ環境と通知設定によっては表示されません。表示は最長約20秒遅れます。activeはサービスの稼働を表し、容量による記録休止は各画面で確認します。
+- トレイは通信・エラーサービスの起動時に表示されます。メニューで両サービスの状態を確認できます。デスクトップ環境と通知設定によっては表示されません。外部からの変更は約20秒ごとに確認します。「稼働中」はサービスの稼働を表し、容量による記録休止は各画面で確認します。
 
 ```sh
 lazily-network-log-decrypt report.json.lnl report.json
@@ -54,7 +63,7 @@ lazily-network-log-decrypt report.json.lnl report.json
 Linux Mint / Ubuntu amd64 のデスクトップ向けです。DEBを保存したフォルダで実行してください。
 
 ```sh
-sudo apt install ./lazily-network-log-monitor_0.1.3-1_amd64.deb
+sudo apt install ./lazily-network-log-monitor_0.1.4-1_amd64.deb
 lazily-network-log-monitor
 ```
 
