@@ -8,9 +8,9 @@ Review which apps connected to which IP addresses, group recurring journal error
 
 ### Downloads / ダウンロード
 
-- **[DEB · Install / インストール](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.3/lazily-network-log-monitor_0.1.3-1_amd64.deb)** — lazily-network-log-monitor_0.1.3-1_amd64.deb
-- **[ZIP · Source, tests and build script / ソース・テスト一式](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.3/LazilyNetworkLogMonitor-0.1.3.zip)**
-- [SHA-256 checksums / 照合用ファイル](https://github.com/lazillywalker/lazilysoft/releases/download/LazilyNetworkLogMonitor-v0.1.3/SHA256SUMS-0.1.3.txt)
+- **[DEB · Install / インストール](https://raw.githubusercontent.com/lazillywalker/lazilysoft/LazilyNetworkLogMonitor-v0.1.3/LazilyNetworkLogMonitor/dist/lazily-network-log-monitor_0.1.3-1_amd64.deb)** — lazily-network-log-monitor_0.1.3-1_amd64.deb
+- **[ZIP · Source, tests and build script / ソース・テスト一式](https://raw.githubusercontent.com/lazillywalker/lazilysoft/LazilyNetworkLogMonitor-v0.1.3/LazilyNetworkLogMonitor/dist/LazilyNetworkLogMonitor-0.1.3.zip)**
+- [SHA-256 checksums / 照合用ファイル](https://raw.githubusercontent.com/lazillywalker/lazilysoft/LazilyNetworkLogMonitor-v0.1.3/LazilyNetworkLogMonitor/dist/SHA256SUMS-0.1.3.txt)
 
 ### Before installing / 導入前の注意
 
@@ -26,16 +26,6 @@ Working setups and bug reports are both welcome. Please include your OS, desktop
 
 正常に動いた場合もぜひお知らせください。OS、デスクトップ、CPU・メモリ使用量、1週間の保存容量、再起動後の状態が参考になります。**Issuesは公開されます。生ログ、DB、鍵、出力ファイル、IPアドレス、個人情報のある画像は投稿しないでください。**
 
-### Download counts / ダウンロード数
-
-[GitHub release statistics / GitHubの集計データ](https://api.github.com/repos/lazillywalker/lazilysoft/releases/tags/LazilyNetworkLogMonitor-v0.1.3) · Check each asset’s `download_count`. Counts include repeat downloads. / ファイルごとの取得回数です。同じ人による再取得も含みます。
-
-```sh
-curl -fsSL 'https://api.github.com/repos/lazillywalker/lazilysoft/releases/tags/LazilyNetworkLogMonitor-v0.1.3' | python3 -c 'import sys,json
-for item in json.load(sys.stdin)["assets"]:
-    if item["name"].endswith((".deb",".zip")):
-        print(item["name"], item["download_count"])'
-```
 
 [Security / 保護範囲](SECURITY.md) · [Test report / 試験結果](TEST_REPORT.md) · [Limitations / 制約](KNOWN_ISSUES.md)
 
