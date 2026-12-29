@@ -14,6 +14,15 @@ Our goal is to make Linux more convenient for everyday work and personal use.
 
 ## Software / ソフトウェア一覧
 
+### [Lazily Network Log Monitor 0.1.2](./LazilyNetworkLogMonitor/)
+
+**Free preview / 無料試験版** · Linux Mint / Ubuntu (amd64)
+
+Review app connections and recurring errors locally. Export a report only when you choose.  
+アプリの通信先と繰り返すエラーをPC内で確認し、必要なときだけ解析用レポートを出力できます。
+
+[Download / ダウンロード](https://github.com/lazillywalker/lazilysoft/releases/tag/LazilyNetworkLogMonitor-v0.1.2) · [日本語](./LazilyNetworkLogMonitor/README_ja.md) · [Report / 動作報告](https://github.com/lazillywalker/lazilysoft/issues/new?template=lazily-network-log-monitor.yml)
+
 ### LazilyFAX
 **Linux FAX Utility**
 

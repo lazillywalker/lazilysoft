@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Lazily Network Log Monitor
+Comment=Review local network connections and prepare offline reports
+Comment[ja]=通信履歴の検索とAI解析用レポートの作成
+Exec=lazily-network-log-monitor
+Icon=network-transmit-receive
+Type=Application
+Terminal=false
+Categories=System;Monitor;

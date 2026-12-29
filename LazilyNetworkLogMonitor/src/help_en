@@ -1,0 +1,9 @@
+Start logging, wait a few seconds and press Search. Closing the window keeps logging.
+Enter dates as 2026-12-01/2026-12-07. Example query: TCP WAN >1000.
+LO = loopback, LAN = non-public, WAN = public. Aggregates use last seen.
+Short flows and unconnected UDP can be missed. — means unknown. SYN is not proof of failure.
+LIMIT / LOW DISK pause logging. GAP indicates missing observations.
+CSV includes up to 2000 records. Reports include summaries and up to 200 samples.
+Check timestamps and ports before sharing. No automatic uploads.
+Errors uses a separate service. Start enables login startup. Retention defaults to 30 days.
+Search refreshes groups. Select a row for context. Default JSON omits messages.

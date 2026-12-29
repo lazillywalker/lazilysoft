@@ -1,0 +1,26 @@
+#!/bin/bash
+set -eu
+if [[ $EUID == 0 ]]; then echo 'Run as desktop user, without sudo.'; exit 1; fi
+p=lazily-network-log-monitor
+data="$HOME/.local/share/$p"
+echo 'Close the GUI first. This will stop logging and remove the package for all users.'
+echo 'GUIを閉じてください。記録を停止し、このPCからパッケージを削除します。'
+echo "$data"
+read -r -p 'Keep logs / ログ保持 = KEEP, delete including exports / 出力も含め削除 = DELETE > ' mode
+case "$mode" in KEEP|DELETE) ;; *) exit 1;; esac
+systemctl --user disable --now "$p.service" "$p-errors.service" "$p-cleanup.timer"
+systemctl --user stop "$p-cleanup.service" "$p-tray.service"
+if [[ $mode == DELETE && -d "$data" ]]; then
+ read -r -p 'Backup / バックアップ (Y/n) > ' reply
+ if [[ $reply != n ]]; then
+   umask 077
+   dest=$(mktemp "$HOME/lazily-network-backup-XXXXXXXX.tar.gz")
+   tar -czf "$dest" -C "$HOME/.local/share" "$p"
+   tar -tzf "$dest" >/dev/null
+   echo "$dest"
+ fi
+ read -r -p 'Confirm permanent removal / 削除の最終確認 > DELETE : ' final
+ [[ "$final" == DELETE ]] || exit 1
+ rm -rf -- "$data"
+fi
+sudo apt remove "$p"

@@ -1,0 +1,12 @@
+[Unit]
+Wants=lazily-network-log-monitor-tray.service
+Description=Lazily Network Log Monitor
+[Service]
+SyslogLevelPrefix=yes
+ExecStart=/usr/bin/python3 -EsB /usr/lib/lazily-network-log-monitor/monitor.py
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+UMask=0077
+[Install]
+WantedBy=default.target

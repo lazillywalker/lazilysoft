@@ -1,0 +1,10 @@
+[Unit]
+Description=Lazily monitoring notification icon
+After=graphical-session-pre.target
+PartOf=graphical-session.target
+[Service]
+ExecStart=/usr/bin/python3 -EsB /usr/lib/lazily-network-log-monitor/tray.py
+Restart=on-failure
+RestartSec=15
+NoNewPrivileges=yes
+UMask=0077

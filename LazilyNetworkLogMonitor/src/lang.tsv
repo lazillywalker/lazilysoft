@@ -1,0 +1,71 @@
+start	記録開始	Start	Starten	기록 시작
+stop	記録停止	Stop	Stoppen	기록 중지
+open	保存先	Folder	Ordner	폴더
+settings	設定	Settings	Einstellungen	설정
+help	使い方	Help	Hilfe	도움말
+delete	通信履歴を削除	Clear connections	Protokolle löschen	전체 삭제
+confirm	通信履歴をすべて削除しますか？ 出力済みファイルは残ります。	Delete all connections? Exports will remain.	Alle Verbindungen löschen? Exporte bleiben erhalten.	모든 연결을 삭제할까요? 내보낸 파일은 남습니다.
+consent	本人の接続先・時刻・設定したプロセス情報をこのPCに保存します。短い通信や未接続UDPは漏れることがあります。開始しますか？	Record your endpoints, times and selected process data locally? Short flows and unconnected UDP can be missed.	Eigene Ziele, Zeiten und ausgewählte Prozessdaten lokal speichern? Kurze Verbindungen und unverbundenes UDP können fehlen.	본인의 접속지, 시각과 지정한 프로세스 정보를 로컬에 저장할까요? 짧은 연결과 비연결 UDP는 누락될 수 있습니다.
+apply	設定を保存	Apply	Übernehmen	적용
+days	保存日数（0＝無期限）	Days (0 = unlimited)	Tage (0 = unbegrenzt)	보관 일수 (0 무제한)
+mb	容量上限 MB（概算）	Soft limit MB	Richtwert MB	용량 한도 MB (근사)
+auto	期限を過ぎた履歴を自動削除	Delete expired records	Abgelaufene Einträge löschen	기간 만료 시 자동 삭제
+rotate	上限時に古い順に削除（自動削除時のみ）	Rotate at limit (auto only)	Bei Limit rotieren (nur automatisch)	한도 도달 시 오래된 기록 삭제 (자동만)
+lan	プライベート・非公開宛先を含める	Include non-public destinations	Nicht öffentliche Ziele erfassen	비공개 주소 포함
+loop	ループバックを含める	Include loopback	Loopback erfassen	루프백 포함
+volume	TCP通信量を記録	Record TCP bytes	TCP-Volumen erfassen	TCP 전송량 기록
+process	プロセス名・PID・パスを記録	Record process, PID and path	Prozess, PID und Pfad erfassen	프로세스, PID, 경로 기록
+apps	除外する実行名（空白区切り）	Skip executables (spaces)	Programme auslassen (Leerzeichen)	제외 실행 파일 (공백 구분)
+ips	除外する接続先 IP / CIDR（空白区切り）	Skip peer IP / CIDR (spaces)	Ziel-IP / CIDR auslassen (Leerzeichen)	제외 대상 IP / CIDR (공백 구분)
+boot	ログイン時に記録を開始	Start at login	Bei Anmeldung starten	로그인 시 시작
+lang	言語（再起動で反映）	Language (restart)	Sprache (Neustart)	언어 (재시작)
+search	検索	Search	Suchen	검색
+query	アプリ・IP・ポート・TCP・WAN・>1000	App, IP, port, TCP, WAN, >1000	App, IP, Port, TCP, WAN, >1000	앱, IP, 포트, TCP, WAN, >1000
+all	すべて	All	Alle	전체
+night	深夜 0〜6時	Night 00–06	Nacht 00–06	심야 0–6시
+new	期間内に初観測した外部IP	New public IPs	Neue öffentliche IPs	새 공인 IP
+syn	SYN状態	SYN state	SYN-Status	SYN 상태
+tx	送信 B	TX B	Gesendet B	송신 B
+rx	受信 B	RX B	Empfangen B	수신 B
+last	最終観測	Last seen	Zuletzt	마지막 관측
+first	初回観測	First seen	Erstmals	첫 관측
+app	アプリ	App	App	앱
+peer	接続先	Peer	Ziel	대상
+port	ポート	Port	Port	포트
+scope	範囲	Scope	Bereich	범위
+state	状態	State	Status	상태
+path	実行パス	Path	Pfad	경로
+local	ローカルIP	Local IP	Lokale IP	로컬 IP
+mask	仮名化（推奨）	Pseudonyms (recommended)	Pseudonyme (empfohlen)	가명 처리 (권장)
+export	AI解析・出力プレビュー	AI report / preview	KI-Bericht / Vorschau	AI 보고서 미리보기
+save	保存	Save	Speichern	저장
+today	本日	Today	Heute	오늘
+off	停止中	Stopped	Gestoppt	중지됨
+on	サービス稼働中	Service active	Dienst aktiv	서비스 실행 중
+warning	適用後に古い記録が削除される場合があります。続けますか？	Older records may be deleted. Continue?	Ältere Einträge können gelöscht werden. Fortfahren?	오래된 기록이 삭제될 수 있습니다. 계속할까요?
+yesterday	昨日	Yesterday	Gestern	어제
+history	監視履歴	Events	Ereignisse	기록 내역
+errors	エラー履歴	Errors	Fehler	오류 기록
+errorconsent	今後の本人のjournalを読み取り、エラーを端末内に保存します。通信記録とは別にログイン時も起動します。本文に機密が残る場合があります。開始しますか？	Read future personal journal entries and save errors locally, including at login? Independent of network logging. Sensitive text may remain.	Eigene Journalfehler lokal speichern und bei Anmeldung starten? Unabhängig vom Netzwerkprotokoll. Texte können vertraulich sein.	이후 본인 저널 오류를 로컬에 저장하고 로그인 시 시작할까요? 통신 기록과 별개이며 민감한 문구가 남을 수 있습니다.
+edays	保存日数（1〜3650）	Days (1–3650)	Tage (1–3650)	보관 일수 (1–3650)
+system	読取可能なカーネル・DNS・ネットワークサービスも対象にする	Include accessible kernel, DNS and network services	Lesbare Kernel-, DNS- und Netzwerkdienste einbeziehen	접근 가능한 커널, DNS 및 네트워크 서비스 포함
+context	同じプロセスの前後30秒も保存	Save same-process context ±30 s	Prozesskontext ±30 s speichern	동일 프로세스 전후 30초 저장
+details	本文・関連ログを出力に含める（機密が残る可能性あり）	Include messages and context (may be sensitive)	Text und Kontext exportieren (evtl. vertraulich)	본문과 관련 기록 포함 (민감 정보 주의)
+clear	エラー全削除	Clear errors	Fehler löschen	오류 전체 삭제
+econfirm	保存済みエラーと関連ログをすべて削除しますか？	Delete all errors and context?	Alle Fehler und Kontext löschen?	모든 오류와 관련 기록을 삭제할까요?
+n	回数	Count	Anzahl	횟수
+kind	分類	Category	Kategorie	분류
+source	発生元	Source	Quelle	출처
+message	最新の詳細（行を選択）	Latest details (select row)	Details (Zeile wählen)	최근 상세 (행 선택)
+notice	開始でログイン時も有効、停止で解除。設定は保存後に反映。分類は推定です。	Start also enables login startup. Stop disables it. Save settings to apply. Categories are estimates.	Start aktiviert den Autostart, Stopp deaktiviert ihn. Einstellungen speichern. Kategorien sind Schätzungen.	시작 시 자동 시작, 중지 시 해제됩니다. 설정을 저장하세요. 분류는 추정입니다.
+network	通信	Network	Netzwerk	통신
+device	機器	Device	Gerät	장치
+crash	クラッシュ	Crash	Absturz	충돌
+monitor	監視サービス	Monitor	Überwachung	모니터
+syscat	システム	System	System	시스템
+savefirst	変更した設定を先に保存してください。	Save the changed settings first.	Änderungen zuerst speichern.	변경된 설정을 먼저 저장하세요.
+audit	操作履歴	Audit	Protokoll	작업 기록
+encrypt	パスワードで暗号化（紛失時は復元できません）	Encrypt with password (no recovery)	Passwortschutz (nicht wiederherstellbar)	암호로 암호화 (분실 시 복구 불가)
+password	12文字以上のパスワード	Password · 12+ characters	Passwort · mindestens 12 Zeichen	비밀번호 12자 이상
+repeat	確認のため再入力	Repeat password	Passwort wiederholen	비밀번호 확인
+plain	暗号化せずに出力しますか？	Save unencrypted?	Unverschlüsselt speichern?	암호화하지 않고 저장할까요?

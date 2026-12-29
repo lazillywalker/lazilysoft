@@ -1,0 +1,8 @@
+Aufzeichnung starten, kurz warten und Suchen drücken. Das Schließen stoppt die Aufzeichnung nicht.
+Zeitraum z. B. 2026-12-01/2026-12-07. Suche z. B. TCP WAN >1000.
+LO = Loopback, LAN = nicht öffentlich, WAN = öffentlich. Maßgeblich ist die letzte Beobachtung.
+Kurze Verbindungen und unverbundenes UDP können fehlen. — bedeutet unbekannt.
+LIMIT / LOW DISK pausieren die Aufzeichnung. GAP meldet eine Lücke.
+CSV bis 2000 Einträge, sonst Statistik und bis 200 Beispiele. Vor Weitergabe prüfen.
+Fehler werden separat erfasst. Start aktiviert den Autostart. Standard sind 30 Tage.
+Suchen aktualisiert die Liste. Zeile für Kontext wählen. JSON enthält standardmäßig keinen Text.

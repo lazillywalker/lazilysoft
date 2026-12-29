@@ -1,0 +1,13 @@
+[Unit]
+Wants=lazily-network-log-monitor-tray.service
+Description=Lazily local error journal collector
+StartLimitIntervalSec=120
+StartLimitBurst=4
+[Service]
+ExecStart=/usr/bin/python3 -EsB /usr/lib/lazily-network-log-monitor/errors.py
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+UMask=0077
+[Install]
+WantedBy=default.target

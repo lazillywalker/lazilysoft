@@ -1,0 +1,8 @@
+[Unit]
+Description=Lazily network log retention
+ConditionPathExists=%h/.local/share/lazily-network-log-monitor/network.sqlite3
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -EsB /usr/lib/lazily-network-log-monitor/db.py
+NoNewPrivileges=yes
+UMask=0077
